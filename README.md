@@ -1,4 +1,4 @@
-# Hi, I'm Delyan (aka `zerotrace0x`) 👋
+# Hi, I'm Dido (aka `zerotrace0x`) 👋
 
 💻 **Cybersecurity Engineer | Offensive Security | Cloud Security | Red Teaming**
 
