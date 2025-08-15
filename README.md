@@ -36,7 +36,7 @@ I’m also an avid builder of security tooling for research, training, and portf
 
 ## 🛠️ Skills & Tools
 
-- **Pentesting & Red Team:** OSCP, CRTO (in progress), Azure Red Team, Web App Security, API Security
+- **Pentesting & Red Team:** CRTO (in progress), CARTP Azure Red Team, Web App Security, API Security
 - **Cloud Security:** Microsoft Azure, GCP, M365 Security Hardening, Cloudflare WAF, Sentinel
 - **Languages:** Go, Python, Bash, PowerShell, C (game engine dev in progress)
 - **Tooling:** Burp Suite Pro, Splunk, Qualys, Defender, Wazuh, Docker
@@ -46,7 +46,7 @@ I’m also an avid builder of security tooling for research, training, and portf
 ## 📜 Certifications
 
 - eJPT | SC-900 | Trend Micro Certified | CrowdStrike Certified | NNCE | Sumo Logic Certified  
-- PNPT (Nov 2024) | CRTO | CARTP | Zero2Auto Malware RE
+- PNPT | CRTO | CARTP | Zero2Auto Malware RE
 
 ---
 
