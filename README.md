@@ -20,6 +20,21 @@ I’m also an avid builder of security tooling for research, training, and portf
 
 ---
 
+### 🔹 [Ronin-C2](https://github.com/zerotrace0x/ronin-c2)
+[![ronin-c2](https://img.shields.io/badge/github-ronin--c2-black?logo=github)](https://github.com/zerotrace0x/ronin-c2)
+> **Custom Command & Control (C2) Framework** — Written in Go, built for research and authorized red team operations.
+
+- Per-agent command queues with unique tasking  
+- API key authentication for secure access  
+- REST API for command dispatch and result retrieval  
+- Modular design for extending payload handlers  
+- Clean, documented code for training and educational purposes  
+
+📄 Includes detailed [README](https://github.com/zerotrace0x/ronin-c2#readme) and setup instructions.  
+⚠️ **Disclaimer:** For legal & authorized testing only.
+
+---
+
 [![PKI Signing Authority](https://img.shields.io/badge/GitHub-PKI%20Signing%20Authority-black?logo=github)](#)
 - Designed & deployed a simulated Public Key Infrastructure with root and intermediate CAs  
 - Documented key issuance, CRL handling, and certificate lifecycle processes  
